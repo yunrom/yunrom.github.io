@@ -503,12 +503,16 @@
       if (e.key === 'ArrowLeft') select(tabs[(i - 1 + tabs.length) % tabs.length]);
     });
   });
-  document.querySelectorAll('.more').forEach(function(b){
+  // [자세히]를 한 번 누르면 모든 카드가 함께 열리고 닫힘
+  var mores = document.querySelectorAll('.more');
+  mores.forEach(function(b){
     b.addEventListener('click', function(){
       var open = b.getAttribute('aria-expanded') !== 'true';
-      b.setAttribute('aria-expanded', open);
-      b.textContent = open ? '접기' : '자세히';
-      document.getElementById(b.getAttribute('aria-controls')).classList.toggle('open', open);
+      mores.forEach(function(m){
+        m.setAttribute('aria-expanded', open);
+        m.textContent = open ? '모두 접기' : '자세히';
+        document.getElementById(m.getAttribute('aria-controls')).classList.toggle('open', open);
+      });
     });
   });
 })();
