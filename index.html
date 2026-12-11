@@ -54,7 +54,7 @@
 
   /* 01 첫 화면 */
   .hero{padding-top:48px}
-  .hero-grid{display:grid;gap:40px;align-items:center}
+  .hero-grid{display:grid;gap:40px;align-items:stretch}
   @media(min-width:860px){.hero-grid{grid-template-columns:1.1fr .9fr}}
   .id{display:flex;align-items:center;gap:18px;margin-bottom:24px}
   .photo{flex:none;width:88px;height:auto;aspect-ratio:600/771;object-fit:cover;border-radius:12px;
@@ -72,6 +72,8 @@
   .kpis span{font-size:13px;color:var(--sub);line-height:1.4;display:block;margin-top:4px}
   .media{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:var(--radius);padding:20px;position:relative}
   .media svg{width:100%;height:auto;display:block}
+  .stage{background:#F5F7F9;border-radius:12px;display:flex;align-items:center}
+  @media(min-width:860px){.media{display:flex;flex-direction:column}.stage{flex:1}}
   .media-bar{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:12px}
   .media-bar small{color:var(--sub);font-size:13px}
   .btn{font:inherit;font-size:14px;font-weight:700;border:1px solid var(--navy);background:var(--surface);color:var(--navy);
@@ -208,6 +210,7 @@
       </ul>
     </div>
     <figure class="media" id="media" style="margin:0">
+      <div class="stage">
       <svg viewBox="0 0 420 280" role="img" aria-labelledby="media-desc">
         <desc id="media-desc">손으로 적은 아이디어 메모가 사라지고, 막대그래프와 오르는 선 그래프로 바뀐 뒤 체크 표시가 나타나는 장면.</desc>
         <rect x="0" y="0" width="420" height="280" rx="12" fill="#F5F7F9"/>
@@ -227,6 +230,7 @@
         <circle class="dot" cx="313" cy="50" r="7" fill="#20354B"/>
         <g class="check"><circle cx="370" cy="40" r="18" fill="#427C7A"/><path d="M361 40 l6 6 l12 -12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
       </svg>
+      </div>
       <div class="media-bar">
         <small>생성 이미지 · 아이디어가 숫자가 되는 과정</small>
         <button class="btn" id="mediaBtn" type="button" aria-pressed="false">일시정지</button>
