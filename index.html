@@ -140,6 +140,12 @@
   .proj .sum{margin:0 0 16px;font-size:15px}
   .featured{border-top:6px solid var(--teal);margin:0 0 32px;box-shadow:0 6px 24px rgba(32,53,75,.08)}
   .featured h3{font-size:21px}
+  .reels{display:grid;grid-template-columns:repeat(2,minmax(0,200px));gap:12px;margin:0 0 16px}
+  .reel{display:block;color:inherit;text-decoration:none}
+  .reel img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
+  .reel span{display:block;margin-top:6px;font-size:12px;color:var(--sub);line-height:1.4}
+  .reel span b{color:var(--navy)}
+  .reel:hover img,.reel:focus-visible img{outline:3px solid var(--teal);outline-offset:2px}
   .badge{display:inline-block;margin-right:8px;padding:2px 10px;border-radius:999px;background:var(--teal);color:#fff;font-size:12px;font-weight:700}
   .more{font:inherit;font-size:14px;font-weight:700;color:var(--navy);background:none;border:0;padding:4px 0;cursor:pointer}
   .more::after{content:" ＋"}
@@ -304,12 +310,22 @@
       <p class="meta"><span class="badge">대표 사례</span>F&amp;B 콘텐츠 · 지금도 운영 중인 개인 채널</p>
       <h3>음식 리뷰 콘텐츠 — 팔로워 20명 계정에서 릴스 조회수 5,000회</h3>
       <p class="sum"><span class="s">같은 음식 리뷰를 릴스와 블로그 후기, 두 형식으로 직접 만들었습니다.</span><span class="s">릴스는 팔로워의 약 250배에 닿았습니다.</span></p>
+      <div class="reels">
+        <a class="reel" href="https://www.instagram.com/reel/DdB5FU8TLDd/" target="_blank" rel="noopener">
+          <img src="images/reel-tteokbokki.jpg" width="480" height="600" loading="lazy" alt="릴스 장면: 국물 무뼈닭발을 젓가락으로 집어 든 모습과 가격 · 토핑 자막">
+          <span><b>조회 5,057회</b> · 평균 7초 시청 · 저장 2</span>
+        </a>
+        <a class="reel" href="https://www.instagram.com/reel/Dd6npVsT4Yj/" target="_blank" rel="noopener">
+          <img src="images/reel-sando.jpg" width="480" height="600" loading="lazy" alt="릴스 장면: 초코 산도를 손으로 갈라 크림을 보여 주는 모습과 식감 자막">
+          <span><b>조회 4,369회</b> · 공유 35회 · 평균 5초 시청</span>
+        </a>
+      </div>
       <button class="more" type="button" aria-expanded="false" aria-controls="d9">자세히</button>
       <div class="detail" id="d9"><div><dl>
         <dt>직접 한 일</dt><dd>릴스 기획 · 촬영 · 편집과 블로그 후기 작성을 모두 혼자 진행, 같은 영상을 네이버 블로그 클립에도 올려 채널 확장(클립 최고 조회수 615회)</dd>
         <dt>릴스 (인스타그램)</dt><dd><ul>
-          <li><a href="https://www.instagram.com/reel/DdB5FU8TLDd/" target="_blank" rel="noopener">릴스 1</a> — 조회수 5,000회+</li>
-          <li><a href="https://www.instagram.com/reel/Dd6npVsT4Yj/" target="_blank" rel="noopener">릴스 2</a> — 조회수 4,000회+</li>
+          <li><a href="https://www.instagram.com/reel/DdB5FU8TLDd/" target="_blank" rel="noopener">엽기떡볶이 국물 무뼈닭발</a> — 조회 5,057회, 본 사람 4,526명</li>
+          <li><a href="https://www.instagram.com/reel/Dd6npVsT4Yj/" target="_blank" rel="noopener">연세우유 더블초코 산도</a> — 조회 4,369회, 본 사람 3,963명, 공유 35회</li>
         </ul></dd>
         <dt>블로그 후기 (네이버)</dt><dd><ul>
           <li><a href="https://m.blog.naver.com/sryun0429/224456481088" target="_blank" rel="noopener">탕화쿵푸 마라반 후기</a> — 조회수 1,334회</li>
@@ -321,48 +337,12 @@
     </article>
 
     <div class="tabs reveal" role="tablist" aria-label="역량별 프로젝트">
-      <button class="tab" role="tab" id="t-plan" aria-controls="p-plan" aria-selected="true">기획</button>
-      <button class="tab" role="tab" id="t-mkt" aria-controls="p-mkt" aria-selected="false" tabindex="-1">마케팅 · 데이터</button>
+      <button class="tab" role="tab" id="t-mkt" aria-controls="p-mkt" aria-selected="true">마케팅 · 데이터</button>
+      <button class="tab" role="tab" id="t-plan" aria-controls="p-plan" aria-selected="false" tabindex="-1">기획</button>
       <button class="tab" role="tab" id="t-ops" aria-controls="p-ops" aria-selected="false" tabindex="-1">운영 · 커뮤니케이션</button>
     </div>
 
-    <div class="panel" role="tabpanel" id="p-plan" aria-labelledby="t-plan">
-      <article class="card proj">
-        <p class="meta">2025.02~ · 프랭크스토어 · 기여도 70%</p>
-        <h3>신규 사업 기획 — 새 카테고리에서 정식 팀까지</h3>
-        <p class="sum">아이디어를 직접 발의해 TF를 꾸리고, 10개월 만에 정식 팀 신설로 이어졌습니다.</p>
-        <button class="more" type="button" aria-expanded="false" aria-controls="d1">자세히</button>
-        <div class="detail" id="d1"><div><dl>
-          <dt>문제</dt><dd>여성 유저 확보를 위한 새 콘텐츠·카테고리가 필요했지만, 그 니즈를 채울 창작자와 콘텐츠가 부족함</dd>
-          <dt>실행</dt><dd><ul><li>소비 맥락 조사로 타깃을 '글·그림 창작자'까지 확장</li><li>잠재 창작자 리스트를 만들고 영업용 정보 정리</li><li>대형 창작자를 포함해 30여 명 유치 과정 지원</li></ul></dd>
-          <dt>결과</dt><dd>TF 10개월 만에 성과와 확장성을 증명해 정식 '창작팀' 신설</dd>
-        </dl></div></div>
-      </article>
-      <article class="card proj">
-        <p class="meta">2025.06 · 프랭크스토어 · 기여도 60%</p>
-        <h3>서비스 기능 기획 — 글 작가용 에디터</h3>
-        <p class="sum">사용자의 불편 세 가지를 찾아 기능 세 가지로 제안했고, 개발이 확정되었습니다.</p>
-        <button class="more" type="button" aria-expanded="false" aria-controls="d2">자세히</button>
-        <div class="detail" id="d2"><div><dl>
-          <dt>불편</dt><dd><ul><li>글 작성·발행 도구 부재</li><li>글 콘텐츠로 수익을 낼 장치 부족</li><li>원하지 않는 콘텐츠 노출로 인한 거부감</li></ul></dd>
-          <dt>제안</dt><dd><ul><li>작성·편집·저장·발행·미리보기 에디터</li><li>특정 지점부터 결제하는 유료 구간 설정</li><li>콘텐츠 노출을 고르는 보기 옵션</li></ul></dd>
-          <dt>결과</dt><dd>개발팀에 기획안을 전달해 개발이 확정</dd>
-        </dl></div></div>
-      </article>
-      <article class="card proj">
-        <p class="meta">프랭크스토어 · 회사 첫 굿즈</p>
-        <h3>굿즈 기획·제작 — 첫 일러스트 굿즈에서 상시 판매 채널까지</h3>
-        <p class="sum"><span class="s">회사에서 처음으로 일러스트 굿즈를 만들어 자사 플랫폼에서 팔고, 네이버 스마트스토어를 열어 판매 채널을 확장했습니다.</span><span class="s">굿즈 판매로 약 500만원의 매출을 냈습니다.</span></p>
-        <button class="more" type="button" aria-expanded="false" aria-controls="d8">자세히</button>
-        <div class="detail" id="d8"><div><dl>
-          <dt>시작</dt><dd>회사에 굿즈 상품이 없던 상태에서 일러스트 굿즈를 처음 기획</dd>
-          <dt>실행</dt><dd><ul><li>일러스트 굿즈 기획과 제작</li><li>자사 플랫폼에서 펀딩으로 첫 판매</li><li>네이버 스마트스토어를 열어 상시 판매 시작</li></ul></dd>
-          <dt>결과</dt><dd><ul><li>굿즈 판매 매출 약 500만원</li><li>한 번의 펀딩에서 끝나지 않고, 굿즈를 꾸준히 팔 수 있는 판매 채널 구축</li></ul></dd>
-        </dl></div></div>
-      </article>
-    </div>
-
-    <div class="panel" role="tabpanel" id="p-mkt" aria-labelledby="t-mkt" hidden>
+    <div class="panel" role="tabpanel" id="p-mkt" aria-labelledby="t-mkt">
       <article class="card proj">
         <p class="meta">2025.02~2026.02 · 프랭크스토어 · 기여도 100%</p>
         <h3>SNS 성장 — 광고비 없이 팔로워 두 배</h3>
@@ -393,6 +373,42 @@
           <dt>역할</dt><dd>SNS 운영과 콘텐츠 기획, 서포터즈 50명 관리, 기획안 작성, KPI 분석</dd>
           <dt>운영 체계</dt><dd>기획 → 제작 → 검수 → 업로드 → 성과 분석 → 개선 흐름 구축, 톤앤매너 가이드 정리</dd>
           <dt>결과</dt><dd>인스타그램 팔로워 3개월 만에 5배 증가, 스타트업 콘텐츠 도달률 1,883% 증가</dd>
+        </dl></div></div>
+      </article>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-plan" aria-labelledby="t-plan" hidden>
+      <article class="card proj">
+        <p class="meta">2025.02~ · 프랭크스토어 · 기여도 70%</p>
+        <h3>신규 사업 기획 — 새 카테고리에서 정식 팀까지</h3>
+        <p class="sum">아이디어를 직접 발의해 TF를 꾸리고, 10개월 만에 정식 팀 신설로 이어졌습니다.</p>
+        <button class="more" type="button" aria-expanded="false" aria-controls="d1">자세히</button>
+        <div class="detail" id="d1"><div><dl>
+          <dt>문제</dt><dd>여성 유저 확보를 위한 새 콘텐츠·카테고리가 필요했지만, 그 니즈를 채울 창작자와 콘텐츠가 부족함</dd>
+          <dt>실행</dt><dd><ul><li>소비 맥락 조사로 타깃을 '글·그림 창작자'까지 확장</li><li>잠재 창작자 리스트를 만들고 영업용 정보 정리</li><li>대형 창작자를 포함해 30여 명 유치 과정 지원</li></ul></dd>
+          <dt>결과</dt><dd>TF 10개월 만에 성과와 확장성을 증명해 정식 '창작팀' 신설</dd>
+        </dl></div></div>
+      </article>
+      <article class="card proj">
+        <p class="meta">프랭크스토어 · 회사 첫 굿즈</p>
+        <h3>굿즈 기획·제작 — 첫 일러스트 굿즈에서 상시 판매 채널까지</h3>
+        <p class="sum"><span class="s">회사에서 처음으로 일러스트 굿즈를 만들어 자사 플랫폼에서 팔고, 네이버 스마트스토어를 열어 판매 채널을 확장했습니다.</span><span class="s">굿즈 판매로 약 500만원의 매출을 냈습니다.</span></p>
+        <button class="more" type="button" aria-expanded="false" aria-controls="d8">자세히</button>
+        <div class="detail" id="d8"><div><dl>
+          <dt>시작</dt><dd>회사에 굿즈 상품이 없던 상태에서 일러스트 굿즈를 처음 기획</dd>
+          <dt>실행</dt><dd><ul><li>일러스트 굿즈 기획과 제작</li><li>자사 플랫폼에서 펀딩으로 첫 판매</li><li>네이버 스마트스토어를 열어 상시 판매 시작</li></ul></dd>
+          <dt>결과</dt><dd><ul><li>굿즈 판매 매출 약 500만원</li><li>한 번의 펀딩에서 끝나지 않고, 굿즈를 꾸준히 팔 수 있는 판매 채널 구축</li></ul></dd>
+        </dl></div></div>
+      </article>
+      <article class="card proj">
+        <p class="meta">2025.06 · 프랭크스토어 · 기여도 60%</p>
+        <h3>서비스 기능 기획 — 글 작가용 에디터</h3>
+        <p class="sum">사용자의 불편 세 가지를 찾아 기능 세 가지로 제안했고, 개발이 확정되었습니다.</p>
+        <button class="more" type="button" aria-expanded="false" aria-controls="d2">자세히</button>
+        <div class="detail" id="d2"><div><dl>
+          <dt>불편</dt><dd><ul><li>글 작성·발행 도구 부재</li><li>글 콘텐츠로 수익을 낼 장치 부족</li><li>원하지 않는 콘텐츠 노출로 인한 거부감</li></ul></dd>
+          <dt>제안</dt><dd><ul><li>작성·편집·저장·발행·미리보기 에디터</li><li>특정 지점부터 결제하는 유료 구간 설정</li><li>콘텐츠 노출을 고르는 보기 옵션</li></ul></dd>
+          <dt>결과</dt><dd>개발팀에 기획안을 전달해 개발이 확정</dd>
         </dl></div></div>
       </article>
     </div>
