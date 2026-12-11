@@ -73,6 +73,8 @@
   .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0;padding:0;list-style:none}
   .kpis li{background:var(--soft);border-radius:12px;padding:14px}
   .kpis li:nth-child(2){background:var(--mint)}
+  .kpis .num .from{display:inline;margin:0 2px 0 0;font-size:.62em;font-weight:700;color:inherit;opacity:.75;line-height:1}
+  .kpis li:nth-child(3) .num{white-space:nowrap}
   .kpis .num{display:block;font-size:clamp(20px,3.4vw,28px);line-height:1.2}
   .kpis span{font-size:13px;color:var(--sub);line-height:1.4;display:block;margin-top:4px}
   .media{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:var(--radius);padding:20px;position:relative}
@@ -215,7 +217,7 @@
       <ul class="kpis" aria-label="핵심 숫자">
         <li><b class="num">10개월</b><span>발의한 TF가 정식 팀이 되기까지</span></li>
         <li><b class="num">2배+</b><span>광고 집행 후 월 온보딩</span></li>
-        <li><b class="num">7%→16%</b><span>한 달 만의 입점률 변화</span></li>
+        <li><b class="num"><span class="from">7%→</span>16%</b><span>한 달 만의 입점률 변화</span></li>
       </ul>
     </div>
     <figure class="media" id="media" style="margin:0">
